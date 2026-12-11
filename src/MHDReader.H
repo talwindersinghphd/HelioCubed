@@ -295,8 +295,8 @@ public:
 			// Can use this if no rotation is needed
 			// angle_to_rotate = 0;
 
-			int cells_to_rotate = angle_to_rotate / (360 / domainSizez);
-			double needed_fraction = angle_to_rotate / (360 / domainSizez) - cells_to_rotate;
+			int cells_to_rotate = angle_to_rotate / (360.0 / domainSizez);
+			double needed_fraction = angle_to_rotate / (360.0 / domainSizez) - cells_to_rotate;
 			cells_to_rotate = cells_to_rotate % domainSizez;
 			cells_to_rotate = domainSizez - cells_to_rotate;
 			// if (procID()==0) {
@@ -355,10 +355,10 @@ public:
 				angle_to_rotate2 = fmod(360 * a_time / carr_rot_time, 360);
 			}
 
-			cells_to_rotate1 = angle_to_rotate1 / (360 / domainSizez);
-			cells_to_rotate2 = angle_to_rotate2 / (360 / domainSizez);
-			needed_fraction1 = angle_to_rotate1 / (360 / domainSizez) - cells_to_rotate1;
-			needed_fraction2 = angle_to_rotate2 / (360 / domainSizez) - cells_to_rotate2;
+			cells_to_rotate1 = angle_to_rotate1 / (360.0 / domainSizez);
+			cells_to_rotate2 = angle_to_rotate2 / (360.0 / domainSizez);
+			needed_fraction1 = angle_to_rotate1 / (360.0 / domainSizez) - cells_to_rotate1;
+			needed_fraction2 = angle_to_rotate2 / (360.0 / domainSizez) - cells_to_rotate2;
 			cells_to_rotate1 = cells_to_rotate1 % domainSizez;
 			cells_to_rotate2 = cells_to_rotate2 % domainSizez;
 			cells_to_rotate1 = domainSizez - cells_to_rotate1;
